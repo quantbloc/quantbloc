@@ -17,3 +17,5 @@
   ## Getting started
 
   Free to browse, plans for full access: https://quantbloc.com/pricing · Guide: https://quantbloc.com/guide
+
+  - Claude skill: https://github.com/quantbloc/quantbloc-skill
